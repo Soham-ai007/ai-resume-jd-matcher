@@ -7,11 +7,8 @@ A lightweight Streamlit web app built with Python and the Gemini API (`google-ge
 ### Input Interface
 ![App Demo](demo/demo1.png)
 
-### Match Score & Missing Keywords
+### Match Score, Missing Keywords & Suggested Improvements
 ![Analysis Result](demo/result.png)
-
-### Suggested Improvements
-![App Features](demo/feature.png)
 
 ## Tech Stack
 - **Language:** Python
