@@ -3,7 +3,15 @@
 A lightweight Streamlit web app built with Python and the Gemini API (`google-genai`) that compares a resume against a job description and outputs an honest match score, missing keywords, and actionable bullet improvements.
 
 ## Preview
-![App Demo](demo.png)
+
+### Input Interface
+![App Demo](demo/demo.png)
+
+### Match Score & Missing Keywords
+![Analysis Result](demo/result.png)
+
+### Suggested Improvements
+![App Features](demo/feature.png)
 
 ## Tech Stack
 - **Language:** Python
